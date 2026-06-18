@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <button onclick="showlog()">clickMe</button>
+    <input type="text" id="myinput" oninput="catchInput()">
+
+    <script>
+        function showlog() {
+            console.log("You click btn")
+        }
+
+        function catchInput() {
+            // let inputId = document.getElementsById("myinput").value;
+            let inputId = document.getElementById("myinput").value;
+            console.log(inputId)
+        }
+    </script>
+</body>
+
+</html>
